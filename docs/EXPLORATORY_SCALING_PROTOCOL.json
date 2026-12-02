@@ -1,0 +1,7 @@
+{
+  "status":"post-primary explanatory experiment, not part of frozen primary contrast",
+  "purpose":"Test known T2 dimensionality mechanism where DNF has many labelled alternatives and scalar observations; do not infer general superiority.",
+  "family":"K labels, 2 nominal branches per label with distinct observation centres. Each invalidates its own label only. Shared latent pair u1,u2 has box bounds ±r1,±r2 and |u1+u2|<=r1; scalar reading uses u1+u2 and instrument halfwidth r2/4. This yields an exact interval per branch, but projection contains 2D latent correlation and is not the restricted scalar-latent model.",
+  "K":[4,6,8,10,12],"repetitions":2,"methods":["IBC","projected_DNF","scalar_projection_sweep"],"workload_prefixes":[1,10,100],"cap_s":3,"order_seed":61783,"queries":"same first two rays and seeded subsequent queries as primary, seed 9173, all retained",
+  "expected":"nominal centres have two disjoint clusters and distinct offsets; every label has a valid branch at sufficiently large radius; no truth specified in advance. Strict-FM original not run for exponential family. The sweep is an exact competitor, not claimed novel."
+}

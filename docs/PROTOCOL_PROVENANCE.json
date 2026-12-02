@@ -1,0 +1,20 @@
+{
+  "scope": "The distributed protocol files retain the experimental design, parameters, seeds, methods, acceptance criteria and chronology of the original protocols. The original digest identifies the pre-execution source; it is not the checksum of a reformatted transcription. The amended launch procedure is documented separately.",
+  "protocols": {
+    "docs/PRIMARY_RAY_PROTOCOL.json": {
+      "original_sha256": "2735fbee067e3c14ad44901cf880779b8c922ad99e9b7084db8e5e5a68729507",
+      "distributed_sha256": "e11bd048c15d2e9e5bbf6d6df8815e3731e70645d3ea5da1cba507ce2db6564a",
+      "note": "Scientific protocol transcribed for distribution; non-scientific annotations and method identifiers normalised."
+    },
+    "docs/EXPLORATORY_SCALING_PROTOCOL.json": {
+      "original_sha256": "a15730dc698533b265927437b8978dacc2f09f0891f5029fc9b1f96a5218698a",
+      "distributed_sha256": "fcb0c96d822dcf0cd3c8b13a63574748d005e670cf7a3af150fdcbdeb16ccb4f",
+      "note": "Scientific protocol transcribed for distribution; non-scientific annotations and method identifiers normalised."
+    },
+    "docs/OR_DESIGN_SPEC.json": {
+      "original_sha256": "86e441956119a4951d79daaa6a1bed766f327fa4d733a108238534496fe3be60",
+      "distributed_sha256": "86e441956119a4951d79daaa6a1bed766f327fa4d733a108238534496fe3be60",
+      "note": "Original protocol bytes retained."
+    }
+  }
+}

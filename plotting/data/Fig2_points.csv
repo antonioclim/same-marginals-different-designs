@@ -1,0 +1,4 @@
+label,x,y,label_dx_pt,label_dy_pt,fails
+A,3/2,0,0,9,true
+B,0,3/2,9,0,true
+Midpoint,3/4,3/4,5,-15,false

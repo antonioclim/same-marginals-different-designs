@@ -1,0 +1,7 @@
+K,IBC_bytes,DNF_bytes,DNF_status,min_convex_pieces
+2,139,257,enumerated,4
+3,255,953,enumerated,8
+4,403,3041,enumerated,16
+5,583,8865,enumerated,32
+6,795,24321,enumerated,64
+8,1315,,not_enumerated,256

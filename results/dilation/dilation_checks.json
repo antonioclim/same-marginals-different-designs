@@ -1,0 +1,3610 @@
+{
+  "cases": 60,
+  "exact_radius_comparisons": 360,
+  "endpoint_implication_checks": 1408,
+  "positive_finite_design_cases": 60,
+  "strict_design_losses": 0,
+  "maximum_observed_ratio": "1",
+  "records": [
+    {
+      "case": 0,
+      "a": "3/10",
+      "epsilon": "1/5",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "0",
+        "1/8",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "9/40",
+            true
+          ],
+          "product": [
+            "9/40",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 1,
+      "a": "3/5",
+      "epsilon": "1/10",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "1",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/8",
+        "1/8",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "24/65",
+            true
+          ],
+          "product": [
+            "24/65",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "13/20",
+            false
+          ],
+          "product": [
+            "13/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "8/15",
+            true
+          ],
+          "product": [
+            "8/15",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 2,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "7/4",
+      "alpha": "8/7",
+      "centres": [
+        "2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "0",
+        "1/4",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "8/75",
+            true
+          ],
+          "product": [
+            "8/75",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 3,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "1",
+      "alpha": "2",
+      "centres": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "0",
+        "1/8",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/10",
+            true
+          ],
+          "product": [
+            "1/10",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "2/5",
+            true
+          ],
+          "product": [
+            "2/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 4,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "3/2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "3/8",
+        "1/4",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "8/25",
+            true
+          ],
+          "product": [
+            "8/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "24/95",
+            true
+          ],
+          "product": [
+            "24/95",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 5,
+      "a": "1/5",
+      "epsilon": "1/10",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "3/2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/2",
+        "1/8",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/25",
+            true
+          ],
+          "product": [
+            "3/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/5",
+            false
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 6,
+      "a": "3/10",
+      "epsilon": "1/10",
+      "kappa": "1",
+      "alpha": "2",
+      "centres": [
+        "2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "3/8",
+        "1/8",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "24/95",
+            true
+          ],
+          "product": [
+            "24/95",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/20",
+            false
+          ],
+          "product": [
+            "7/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "7/20",
+            false
+          ],
+          "product": [
+            "7/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 7,
+      "a": "1/5",
+      "epsilon": "1/10",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "3/8",
+        "1/4",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 8,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "3/2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "3/8",
+        "1/4",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "12/55",
+            true
+          ],
+          "product": [
+            "12/55",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "4/15",
+            true
+          ],
+          "product": [
+            "4/15",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 9,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "1",
+      "alpha": "2",
+      "centres": [
+        "3/2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "3/8",
+        "0",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "4/25",
+            true
+          ],
+          "product": [
+            "4/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/10",
+            true
+          ],
+          "product": [
+            "1/10",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 10,
+      "a": "3/5",
+      "epsilon": "1/10",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "1",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "1/2",
+        "1/4",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/5",
+            true
+          ],
+          "product": [
+            "3/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "13/20",
+            false
+          ],
+          "product": [
+            "13/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "12/25",
+            true
+          ],
+          "product": [
+            "12/25",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 11,
+      "a": "1/5",
+      "epsilon": "1/10",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "0",
+        "1/8",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/5",
+            false
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 12,
+      "a": "3/10",
+      "epsilon": "1/5",
+      "kappa": "1/2",
+      "alpha": "4",
+      "centres": [
+        "1/2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/50",
+            true
+          ],
+          "product": [
+            "3/50",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/5",
+            true
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 13,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "0",
+        "1/4",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/15",
+            true
+          ],
+          "product": [
+            "1/15",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/15",
+            true
+          ],
+          "product": [
+            "1/15",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 14,
+      "a": "1/2",
+      "epsilon": "1/5",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "0",
+        "1/4",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/2",
+            true
+          ],
+          "product": [
+            "1/2",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/5",
+            false
+          ],
+          "product": [
+            "3/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/4",
+            true
+          ],
+          "product": [
+            "1/4",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 15,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/8",
+        "1/4",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "32/65",
+            true
+          ],
+          "product": [
+            "32/65",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 16,
+      "a": "3/5",
+      "epsilon": "1/5",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/4",
+        "1/4",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "6/35",
+            true
+          ],
+          "product": [
+            "6/35",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 17,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "2",
+      "alpha": "1",
+      "centres": [
+        "2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "3/8",
+        "1/4",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "32/75",
+            true
+          ],
+          "product": [
+            "32/75",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 18,
+      "a": "3/5",
+      "epsilon": "1/10",
+      "kappa": "7/4",
+      "alpha": "8/7",
+      "centres": [
+        "2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "1/4",
+        "0",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "13/20",
+            false
+          ],
+          "product": [
+            "13/20",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "13/20",
+            false
+          ],
+          "product": [
+            "13/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "13/20",
+            false
+          ],
+          "product": [
+            "13/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 19,
+      "a": "1/5",
+      "epsilon": "1/10",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/4",
+        "1/4",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/25",
+            true
+          ],
+          "product": [
+            "2/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "4/75",
+            true
+          ],
+          "product": [
+            "4/75",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 20,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "1",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "3/8",
+        "1/4",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "16/55",
+            true
+          ],
+          "product": [
+            "16/55",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 21,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "7/4",
+      "alpha": "8/7",
+      "centres": [
+        "3/2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/8",
+        "1/8",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "24/85",
+            true
+          ],
+          "product": [
+            "24/85",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "2/5",
+            true
+          ],
+          "product": [
+            "2/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 22,
+      "a": "1/2",
+      "epsilon": "1/10",
+      "kappa": "7/4",
+      "alpha": "8/7",
+      "centres": [
+        "1",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "1/8",
+        "1/8",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "4/9",
+            true
+          ],
+          "product": [
+            "4/9",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "11/20",
+            false
+          ],
+          "product": [
+            "11/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/2",
+            true
+          ],
+          "product": [
+            "1/2",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 23,
+      "a": "3/10",
+      "epsilon": "1/10",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "1/2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/40",
+            true
+          ],
+          "product": [
+            "3/40",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/20",
+            false
+          ],
+          "product": [
+            "7/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/25",
+            true
+          ],
+          "product": [
+            "3/25",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 24,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "1",
+      "alpha": "2",
+      "centres": [
+        "1",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/2",
+        "1/4",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/5",
+            true
+          ],
+          "product": [
+            "2/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 25,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "3/2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/8",
+        "1/4",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "12/85",
+            true
+          ],
+          "product": [
+            "12/85",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "12/55",
+            true
+          ],
+          "product": [
+            "12/55",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 26,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "2",
+      "alpha": "1",
+      "centres": [
+        "2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "1/4",
+        "0",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "8/45",
+            true
+          ],
+          "product": [
+            "8/45",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/20",
+            true
+          ],
+          "product": [
+            "3/20",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 27,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "1",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/4",
+        "1/8",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "4/45",
+            true
+          ],
+          "product": [
+            "4/45",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "2/15",
+            true
+          ],
+          "product": [
+            "2/15",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 28,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "1",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "1/2",
+        "0",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/5",
+            true
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "8/35",
+            true
+          ],
+          "product": [
+            "8/35",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 29,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "1/2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "0",
+        "1/4",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 30,
+      "a": "1/2",
+      "epsilon": "1/5",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "1",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/4",
+        "1/8",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/7",
+            true
+          ],
+          "product": [
+            "2/7",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/5",
+            false
+          ],
+          "product": [
+            "3/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "2/5",
+            true
+          ],
+          "product": [
+            "2/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 31,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "1",
+      "alpha": "2",
+      "centres": [
+        "2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "3/8",
+        "1/8",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "32/95",
+            true
+          ],
+          "product": [
+            "32/95",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "8/75",
+            true
+          ],
+          "product": [
+            "8/75",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 32,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "3/8",
+        "1/4",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "32/75",
+            true
+          ],
+          "product": [
+            "32/75",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/5",
+            true
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 33,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "3/8",
+        "0",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "32/75",
+            true
+          ],
+          "product": [
+            "32/75",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "8/25",
+            true
+          ],
+          "product": [
+            "8/25",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 34,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "2",
+      "alpha": "1",
+      "centres": [
+        "2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "3/8",
+        "0",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "32/75",
+            true
+          ],
+          "product": [
+            "32/75",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "24/55",
+            true
+          ],
+          "product": [
+            "24/55",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 35,
+      "a": "3/5",
+      "epsilon": "1/5",
+      "kappa": "1",
+      "alpha": "2",
+      "centres": [
+        "1/2",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "3/8",
+        "0",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "12/55",
+            true
+          ],
+          "product": [
+            "12/55",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "18/35",
+            true
+          ],
+          "product": [
+            "18/35",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 36,
+      "a": "3/10",
+      "epsilon": "1/5",
+      "kappa": "2",
+      "alpha": "1",
+      "centres": [
+        "2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "3/8",
+        "1/8",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "6/65",
+            true
+          ],
+          "product": [
+            "6/65",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 37,
+      "a": "1/5",
+      "epsilon": "1/5",
+      "kappa": "1/2",
+      "alpha": "4",
+      "centres": [
+        "1",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "1/4",
+        "0",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "4/15",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/10",
+            false
+          ],
+          "product": [
+            "3/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/25",
+            true
+          ],
+          "product": [
+            "3/25",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 38,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "8/25",
+            true
+          ],
+          "product": [
+            "8/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 39,
+      "a": "3/10",
+      "epsilon": "1/5",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "3/2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "3/8",
+        "0",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "18/55",
+            true
+          ],
+          "product": [
+            "18/55",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 40,
+      "a": "1/2",
+      "epsilon": "1/5",
+      "kappa": "1/2",
+      "alpha": "4",
+      "centres": [
+        "1",
+        "1",
+        "3/2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "0",
+        "0",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/2",
+            true
+          ],
+          "product": [
+            "1/2",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/5",
+            false
+          ],
+          "product": [
+            "3/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "6/19",
+            true
+          ],
+          "product": [
+            "6/19",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 41,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "1/2",
+      "alpha": "4",
+      "centres": [
+        "2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/4",
+        "1/4",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "16/45",
+            true
+          ],
+          "product": [
+            "16/45",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 42,
+      "a": "3/5",
+      "epsilon": "1/5",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "1",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/4",
+        "1/8",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "12/25",
+            true
+          ],
+          "product": [
+            "12/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "12/25",
+            true
+          ],
+          "product": [
+            "12/25",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 43,
+      "a": "1/2",
+      "epsilon": "1/10",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "1",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "1/2",
+        "1/4",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/5",
+            true
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "11/20",
+            false
+          ],
+          "product": [
+            "11/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "11/20",
+            false
+          ],
+          "product": [
+            "11/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 44,
+      "a": "3/5",
+      "epsilon": "1/10",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "3/2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "0",
+        "0",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "9/20",
+            true
+          ],
+          "product": [
+            "9/20",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "13/20",
+            false
+          ],
+          "product": [
+            "13/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "13/20",
+            false
+          ],
+          "product": [
+            "13/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 45,
+      "a": "3/10",
+      "epsilon": "1/10",
+      "kappa": "1",
+      "alpha": "2",
+      "centres": [
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/4",
+        "0",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/15",
+            true
+          ],
+          "product": [
+            "1/15",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/20",
+            false
+          ],
+          "product": [
+            "7/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/40",
+            true
+          ],
+          "product": [
+            "3/40",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 46,
+      "a": "3/5",
+      "epsilon": "1/5",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "3/2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/5",
+            true
+          ],
+          "product": [
+            "3/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/10",
+            true
+          ],
+          "product": [
+            "3/10",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 47,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "5/4",
+      "alpha": "8/5",
+      "centres": [
+        "3/2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "0",
+        "1/4",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/5",
+            true
+          ],
+          "product": [
+            "2/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "4/45",
+            true
+          ],
+          "product": [
+            "4/45",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 48,
+      "a": "1/5",
+      "epsilon": "1/10",
+      "kappa": "1/2",
+      "alpha": "4",
+      "centres": [
+        "3/2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/4",
+        "1/8",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/15",
+            true
+          ],
+          "product": [
+            "2/15",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/5",
+            true
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 49,
+      "a": "3/5",
+      "epsilon": "1/5",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "3/8",
+        "1/4",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "16/25",
+            true
+          ],
+          "product": [
+            "16/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/10",
+            true
+          ],
+          "product": [
+            "3/10",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 50,
+      "a": "2/5",
+      "epsilon": "1/10",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "1/2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/4",
+        "0",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "4/25",
+            true
+          ],
+          "product": [
+            "4/25",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "9/20",
+            false
+          ],
+          "product": [
+            "9/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 51,
+      "a": "1/2",
+      "epsilon": "1/5",
+      "kappa": "1/4",
+      "alpha": "8",
+      "centres": [
+        "2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "3/8",
+        "0",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "8/19",
+            true
+          ],
+          "product": [
+            "8/19",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "3/5",
+            false
+          ],
+          "product": [
+            "3/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "2/11",
+            true
+          ],
+          "product": [
+            "2/11",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 52,
+      "a": "3/10",
+      "epsilon": "1/10",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "1/4",
+        "1/8",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "4/15",
+            true
+          ],
+          "product": [
+            "4/15",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/20",
+            false
+          ],
+          "product": [
+            "7/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "7/20",
+            false
+          ],
+          "product": [
+            "7/20",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 53,
+      "a": "1/2",
+      "epsilon": "1/10",
+      "kappa": "2",
+      "alpha": "1",
+      "centres": [
+        "2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "2/5",
+            true
+          ],
+          "product": [
+            "2/5",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "11/20",
+            false
+          ],
+          "product": [
+            "11/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/2",
+            true
+          ],
+          "product": [
+            "1/2",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 54,
+      "a": "2/5",
+      "epsilon": "1/5",
+      "kappa": "1/2",
+      "alpha": "4",
+      "centres": [
+        "3/2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "3/2"
+      ],
+      "noises": [
+        "1/4",
+        "0",
+        "1/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/2",
+            false
+          ],
+          "product": [
+            "1/2",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "32/65",
+            true
+          ],
+          "product": [
+            "32/65",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 55,
+      "a": "3/10",
+      "epsilon": "1/5",
+      "kappa": "3/2",
+      "alpha": "4/3",
+      "centres": [
+        "2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "3/2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/2",
+        "0",
+        "0"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/10",
+            true
+          ],
+          "product": [
+            "3/10",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "2/5",
+            false
+          ],
+          "product": [
+            "2/5",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/10",
+            true
+          ],
+          "product": [
+            "3/10",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 56,
+      "a": "1/5",
+      "epsilon": "1/10",
+      "kappa": "2",
+      "alpha": "1",
+      "centres": [
+        "2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "1/2"
+      ],
+      "noises": [
+        "3/8",
+        "0",
+        "1/4"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/4",
+            false
+          ],
+          "product": [
+            "1/4",
+            false
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 57,
+      "a": "3/5",
+      "epsilon": "1/5",
+      "kappa": "7/4",
+      "alpha": "8/7",
+      "centres": [
+        "2",
+        "1",
+        "1/2"
+      ],
+      "slopes": [
+        "1",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "1/4",
+        "1/4",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/10",
+            false
+          ],
+          "product": [
+            "7/10",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "3/25",
+            true
+          ],
+          "product": [
+            "3/25",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    },
+    {
+      "case": 58,
+      "a": "3/10",
+      "epsilon": "1/10",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "1/2",
+        "1",
+        "1"
+      ],
+      "slopes": [
+        "2",
+        "0",
+        "1"
+      ],
+      "noises": [
+        "1/2",
+        "1/4",
+        "1/2"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "3/50",
+            true
+          ],
+          "product": [
+            "3/50",
+            true
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "7/20",
+            false
+          ],
+          "product": [
+            "7/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "1/5",
+            true
+          ],
+          "product": [
+            "1/5",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 1,
+      "product_choice": 1,
+      "ratio": "1"
+    },
+    {
+      "case": 59,
+      "a": "1/2",
+      "epsilon": "1/10",
+      "kappa": "3/4",
+      "alpha": "8/3",
+      "centres": [
+        "2",
+        "1",
+        "2"
+      ],
+      "slopes": [
+        "1/2",
+        "0",
+        "2"
+      ],
+      "noises": [
+        "1/8",
+        "0",
+        "3/8"
+      ],
+      "radii": [
+        {
+          "probe": 0,
+          "joint": [
+            "11/20",
+            false
+          ],
+          "product": [
+            "11/20",
+            false
+          ]
+        },
+        {
+          "probe": 1,
+          "joint": [
+            "11/20",
+            false
+          ],
+          "product": [
+            "11/20",
+            false
+          ]
+        },
+        {
+          "probe": 2,
+          "joint": [
+            "8/19",
+            true
+          ],
+          "product": [
+            "8/19",
+            true
+          ]
+        }
+      ],
+      "joint_choice": 0,
+      "product_choice": 0,
+      "ratio": "1"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "scope": "exploratory after random test; fixed analytic family, no alteration of previous 60 cases",
+  "records": [
+    {
+      "kappa": "1/100",
+      "alpha": "200",
+      "radii": {
+        "joint0": [
+          "2",
+          false
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "50/3"
+    },
+    {
+      "kappa": "1/50",
+      "alpha": "100",
+      "radii": {
+        "joint0": [
+          "1",
+          false
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "25/3"
+    },
+    {
+      "kappa": "1/20",
+      "alpha": "40",
+      "radii": {
+        "joint0": [
+          "2/5",
+          false
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "10/3"
+    },
+    {
+      "kappa": "1/10",
+      "alpha": "20",
+      "radii": {
+        "joint0": [
+          "1/5",
+          false
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "5/3"
+    },
+    {
+      "kappa": "1/5",
+      "alpha": "10",
+      "radii": {
+        "joint0": [
+          "1/10",
+          false
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "1"
+    },
+    {
+      "kappa": "1/2",
+      "alpha": "4",
+      "radii": {
+        "joint0": [
+          "1/10",
+          true
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "1"
+    },
+    {
+      "kappa": "1",
+      "alpha": "2",
+      "radii": {
+        "joint0": [
+          "1/10",
+          true
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "1"
+    },
+    {
+      "kappa": "2",
+      "alpha": "1",
+      "radii": {
+        "joint0": [
+          "1/10",
+          true
+        ],
+        "joint1": [
+          "3/25",
+          false
+        ],
+        "product0": [
+          "1/10",
+          true
+        ],
+        "product1": [
+          "3/25",
+          false
+        ]
+      },
+      "ratio": "1"
+    }
+  ]
+}

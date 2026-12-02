@@ -1,0 +1,5 @@
+panel,segment,x1,t1,x2,t2,line_style
+joint,diagonal,0,1/10,1/25,1/50,-
+joint,horizontal,1/25,1/50,6/25,1/50,--
+product,diagonal,0,1/10,1/20,0,-
+product,horizontal,1/20,0,6/25,0,-

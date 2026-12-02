@@ -1,0 +1,8 @@
+parameter,value,meaning
+sensitivity_L,2,Latent discrepancy sensitivity in Theorem 1
+nominal_shift,1/10,Absolute nominal shift
+regret_tolerance,1/25,Fixed utility regret tolerance
+ray_t_over_x,1/10,Measurement scale on common ray
+x_max,6/25,Horizontal display limit
+t_max,3/25,Vertical display limit
+samples,481,Number of curve display samples

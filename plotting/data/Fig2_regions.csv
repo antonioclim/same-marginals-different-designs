@@ -1,0 +1,4 @@
+region,xmin,xmax,ymin,ymax
+failure_right,1,9/5,0,9/5
+failure_top,0,1,1,9/5
+sufficient,0,1,0,1

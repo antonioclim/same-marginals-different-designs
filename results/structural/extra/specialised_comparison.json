@@ -1,0 +1,202 @@
+[
+  {
+    "n": 4,
+    "k": 4,
+    "m": 1,
+    "model": "joint_scalar",
+    "radius": [
+      "3",
+      true
+    ],
+    "stats": {
+      "planes": 9,
+      "potential_bases": 9,
+      "nonsingular_bases": 9,
+      "distinct_affine_bases": 9,
+      "nonconstant_terms": 3,
+      "terms": 2,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "n": 8,
+    "k": 4,
+    "m": 1,
+    "model": "joint_scalar",
+    "radius": [
+      "5999/2000",
+      true
+    ],
+    "stats": {
+      "planes": 17,
+      "potential_bases": 17,
+      "nonsingular_bases": 17,
+      "distinct_affine_bases": 17,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 24,
+      "projected_branches": 8
+    }
+  },
+  {
+    "n": 12,
+    "k": 4,
+    "m": 1,
+    "model": "joint_scalar",
+    "radius": [
+      "2999/1000",
+      true
+    ],
+    "stats": {
+      "planes": 25,
+      "potential_bases": 25,
+      "nonsingular_bases": 25,
+      "distinct_affine_bases": 25,
+      "nonconstant_terms": 7,
+      "terms": 4,
+      "projected_rows": 36,
+      "projected_branches": 12
+    }
+  },
+  {
+    "n": 16,
+    "k": 4,
+    "m": 1,
+    "model": "joint_scalar",
+    "radius": [
+      "5997/2000",
+      true
+    ],
+    "stats": {
+      "planes": 33,
+      "potential_bases": 33,
+      "nonsingular_bases": 33,
+      "distinct_affine_bases": 33,
+      "nonconstant_terms": 9,
+      "terms": 5,
+      "projected_rows": 48,
+      "projected_branches": 16
+    }
+  },
+  {
+    "n": 24,
+    "k": 4,
+    "m": 1,
+    "model": "joint_scalar",
+    "radius": [
+      "1199/400",
+      true
+    ],
+    "stats": {
+      "planes": 49,
+      "potential_bases": 49,
+      "nonsingular_bases": 49,
+      "distinct_affine_bases": 49,
+      "nonconstant_terms": 13,
+      "terms": 7,
+      "projected_rows": 72,
+      "projected_branches": 24
+    }
+  },
+  {
+    "n": 32,
+    "k": 4,
+    "m": 1,
+    "model": "joint_scalar",
+    "radius": [
+      "5993/2000",
+      true
+    ],
+    "stats": {
+      "planes": 65,
+      "potential_bases": 65,
+      "nonsingular_bases": 65,
+      "distinct_affine_bases": 65,
+      "nonconstant_terms": 17,
+      "terms": 9,
+      "projected_rows": 96,
+      "projected_branches": 32
+    }
+  },
+  {
+    "n": 4,
+    "k": 4,
+    "m": 2,
+    "model": "independent_boxes",
+    "radius": [
+      "1/2",
+      true
+    ],
+    "stats": {
+      "planes": 10,
+      "potential_bases": 45,
+      "nonsingular_bases": 25,
+      "distinct_affine_bases": 25,
+      "nonconstant_terms": 9,
+      "terms": 3,
+      "projected_rows": 16,
+      "projected_branches": 4
+    }
+  },
+  {
+    "n": 8,
+    "k": 4,
+    "m": 2,
+    "model": "independent_boxes",
+    "radius": [
+      "1/2",
+      true
+    ],
+    "stats": {
+      "planes": 14,
+      "potential_bases": 91,
+      "nonsingular_bases": 45,
+      "distinct_affine_bases": 45,
+      "nonconstant_terms": 15,
+      "terms": 6,
+      "projected_rows": 32,
+      "projected_branches": 8
+    }
+  },
+  {
+    "n": 12,
+    "k": 4,
+    "m": 2,
+    "model": "independent_boxes",
+    "radius": [
+      "1/2",
+      true
+    ],
+    "stats": {
+      "planes": 18,
+      "potential_bases": 153,
+      "nonsingular_bases": 65,
+      "distinct_affine_bases": 65,
+      "nonconstant_terms": 21,
+      "terms": 8,
+      "projected_rows": 48,
+      "projected_branches": 12
+    }
+  },
+  {
+    "n": 16,
+    "k": 4,
+    "m": 2,
+    "model": "independent_boxes",
+    "radius": [
+      "1/2",
+      true
+    ],
+    "stats": {
+      "planes": 22,
+      "potential_bases": 231,
+      "nonsingular_bases": 85,
+      "distinct_affine_bases": 85,
+      "nonconstant_terms": 27,
+      "terms": 10,
+      "projected_rows": 64,
+      "projected_branches": 16
+    }
+  }
+]

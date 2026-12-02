@@ -1,0 +1,4 @@
+{"rep": 0, "case": "boxes_12_6_2", "case_index": 6, "method": "IBC", "status": "timeout", "wall_s": 3.325133754999115, "stderr": "", "records": []}
+{"rep": 1, "case": "scalar_joint_2r", "case_index": 9, "method": "specialised_sweep", "status": "timeout", "wall_s": 4.92023247600082, "stderr": "", "records": []}
+{"rep": 1, "case": "poly_coupled_2", "case_index": 11, "method": "IBC", "status": "timeout", "wall_s": 3.477200160999928, "stderr": "", "records": []}
+{"rep": 0, "case": "boxes_4_3_1", "case_index": 3, "method": "projected_DNF", "status": "timeout", "wall_s": 3.0365193750003527, "stderr": "", "records": []}

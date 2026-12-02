@@ -1,0 +1,83 @@
+{
+  "primary_records": 8574,
+  "unique_primary_queries": 1302,
+  "by_case": [
+    {
+      "case": "zero_closed",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "zero_open",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "infinite",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "boxes_4_3_1",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "boxes_6_3_2",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "boxes_9_4_2",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "boxes_12_6_2",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "boxes_6_3_3",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "scalar_joint",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "scalar_joint_2r",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "poly_coupled_1",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "poly_coupled_2",
+      "verified_ray_queries": 2,
+      "compiled_DNF": false
+    },
+    {
+      "case": "degenerate_poly",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    },
+    {
+      "case": "thin_margin",
+      "verified_ray_queries": 100,
+      "compiled_DNF": true
+    }
+  ],
+  "point_NO_verified": 26,
+  "point_YES_verified": 52,
+  "point_unresolved": 6,
+  "scaling_records": 2001,
+  "representation_formulas": 6,
+  "atlas_answers": 985,
+  "all_agree": true
+}

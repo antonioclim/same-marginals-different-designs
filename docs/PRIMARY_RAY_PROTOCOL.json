@@ -1,0 +1,51 @@
+{
+  "purpose": "Primary computational challenge; model and query protocol fixed before generating cases or observing their outcomes",
+  "seeds": {
+    "models": 632027,
+    "rays": 736021,
+    "order": 74321,
+    "designs": 916703,
+    "milp": 81871
+  },
+  "ray_cases": [
+    "zero_closed",
+    "zero_open",
+    "infinite",
+    "boxes_4_3_1",
+    "boxes_6_3_2",
+    "boxes_9_4_2",
+    "boxes_12_6_2",
+    "boxes_6_3_3",
+    "scalar_joint",
+    "scalar_joint_2r",
+    "poly_coupled_1",
+    "poly_coupled_2",
+    "degenerate_poly",
+    "thin_margin"
+  ],
+  "methods": [
+    "IBC",
+    "strict_FM",
+    "projected_DNF",
+    "specialised_sweep_if_applicable"
+  ],
+  "workload_prefixes": [
+    1,
+    10,
+    100
+  ],
+  "repetitions": 2,
+  "wall_cap_seconds_per_workload": 3.0,
+  "timing": "fresh sequential worker processes, common wall deadline includes process startup, model validation, construction, independent verification and query output; checkpoints report worker elapsed from entry; cumulative checkpoint timing, not independent q runs; per-component timers and peak process RSS; all incomplete prefixes unresolved; do not impute timeouts as completed timings",
+  "correctness": "exact Fraction results; verify IBC full formula with original alternate FM and Cramer reconstruction, queries with separate event test; strict_FM and projected_DNF cross-check each result; Specialised sweep verified via projected_DNF; compare all common outputs; no floating output alone is a certificate",
+  "gates": {
+    "correctness": "zero disagreements among completed verified outputs; diagnose and rerun any failures",
+    "reuse": "report paired complete workloads and count any demonstrated amortisation, no universal speedup claim; at least one complete q=100 workload with exact geometry and useful reuse or restrict claim to structural results",
+    "coupling": "include same-optimum and strict-loss cases, report zero/infinite separately, no post-hoc filtering",
+    "design": "exact comparison of cut master and exhaustive catalogue on all small OR instances; compare exact DP and HiGHS master on identical cuts; solver status separate from exact certification"
+  },
+  "milp_challenge": "fixed point conflict feasibility, bounded rational fixtures, big-M disjunction per candidate, maximise common strict margin; reconstruct a rational witness from selected original branches; on numerical no-witness use exact projected_DNF; 1.5 s cap per worker, one pass, three points per case; diagnostic complement, not a radius solver",
+  "design_challenge": "six stylised three-zone allocation variants with affine benefit; two demand regimes, one shared continuous deviation and optional independently admissible observation copy; four probes with costs; exhaustive 16 subsets; compare joint/product radii at fixed r and budgeted optimal design, retain same-design and reversal cases; exact witness cuts with DP/MILP proposals and exhaustive reference; no measured data",
+  "ablations": "preselected first four applicable compact cases; syntactic basis dedup and branch/term simplification counts and time, factored vs projected tuple disjunction on bounded cases; exact checks; exploratory if implementation corrected",
+  "scope": "Synthetic computational experiment; no physical validation. Prior held-out results are not part of this comparison."
+}

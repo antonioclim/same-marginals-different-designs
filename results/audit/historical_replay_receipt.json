@@ -1,0 +1,146 @@
+{
+  "version": "1.0.0-rc1",
+  "checks": {
+    "results/structural/t1_plus.json": "binary_equal",
+    "results/representation_gap.json": "binary_equal",
+    "results/dilation/dilation_checks.json": "binary_equal",
+    "results/dilation/dilation_targeted.json": "binary_equal",
+    "results/or_budget_extension.json": "binary_equal",
+    "results/audit/audit_receipt.json": "binary_equal",
+    "results/structural/core/reversal.json": "binary_equal",
+    "results/structural/core/models.json": "binary_equal",
+    "results/structural/core/sat.json": "binary_equal",
+    "results/structural/core/masters.json": "binary_equal",
+    "results/structural/core/atlas.json": "binary_equal",
+    "results/structural/core/edges.json": "binary_equal",
+    "results/structural/core/designs.json": "binary_equal",
+    "results/or/or_2.json": "equal_excluding_timing_fields",
+    "results/or/or_5.json": "equal_excluding_timing_fields",
+    "results/or/or_0.json": "equal_excluding_timing_fields",
+    "results/or/or_4.json": "equal_excluding_timing_fields",
+    "results/or/or_3.json": "equal_excluding_timing_fields",
+    "results/or/or_1.json": "equal_excluding_timing_fields"
+  },
+  "adversarial": {
+    "genuine": [
+      "radius",
+      "atlas",
+      "decide",
+      "design",
+      "unresolved_not_certificate"
+    ],
+    "rejected": [
+      "wrong_radius",
+      "wrong_boundary",
+      "integer_boundary",
+      "invalid_origin_index",
+      "invalid_origin_latent",
+      "off_ray_witness",
+      "negative_delta",
+      "negative_world_index",
+      "boolean_world_index",
+      "wrong_input_hash",
+      "wrong_probe",
+      "empty_formula",
+      "integer_strict_flag",
+      "empty_design_trace",
+      "invalid_master_cost",
+      "empty_atlas",
+      "flipped_decision",
+      "duplicate_json_key",
+      "nonfinite_json",
+      "-O radius.json",
+      "-O wrong_radius.json",
+      "-OO radius.json",
+      "-OO wrong_radius.json",
+      "PYTHONOPTIMIZE=1"
+    ],
+    "scope": "CLI proof fields, malformed JSON, optimisation-mode guard; not a security guarantee for arbitrary code execution or denial-of-service"
+  },
+  "evidence": {
+    "primary_records": 8574,
+    "unique_primary_queries": 1302,
+    "by_case": [
+      {
+        "case": "zero_closed",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "zero_open",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "infinite",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "boxes_4_3_1",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "boxes_6_3_2",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "boxes_9_4_2",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "boxes_12_6_2",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "boxes_6_3_3",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "scalar_joint",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "scalar_joint_2r",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "poly_coupled_1",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "poly_coupled_2",
+        "verified_ray_queries": 2,
+        "compiled_DNF": false
+      },
+      {
+        "case": "degenerate_poly",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      },
+      {
+        "case": "thin_margin",
+        "verified_ray_queries": 100,
+        "compiled_DNF": true
+      }
+    ],
+    "point_NO_verified": 26,
+    "point_YES_verified": 52,
+    "point_unresolved": 6,
+    "scaling_records": 2001,
+    "representation_formulas": 6,
+    "atlas_answers": 985,
+    "all_agree": true
+  },
+  "environment": "CPython 3.13.5; Linux x86-64; NumPy 2.3.5; SciPy 1.17.0; Matplotlib 3.10.8",
+  "scope": "Actual execution of standalone package; no new primary timed workload; no native Windows or formal proof-assistant verification.",
+  "provenance_note": "Historical execution receipt for the indicated release candidate. Paths have been updated to the distribution layout. Binary equality refers to the original replay comparison, not a new execution or byte identity after descriptive identifier normalisation."
+}

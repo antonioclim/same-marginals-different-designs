@@ -1,0 +1,4 @@
+parameter,value,meaning
+threshold,1,Strict failure threshold
+witness_high,3/2,Nonzero coordinate of witness A or B
+axis_max,9/5,Horizontal and vertical display limit

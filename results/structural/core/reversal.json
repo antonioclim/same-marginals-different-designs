@@ -1,0 +1,1322 @@
+[
+  {
+    "L": 1,
+    "d": "1/12",
+    "eps": "1/12",
+    "alpha": "1/6",
+    "product": false,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/4",
+      false
+    ],
+    "reference": [
+      "1/4",
+      false
+    ],
+    "witness": {
+      "y": [
+        "1/12000"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "333/8000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "1001/8000"
+          ]
+        ]
+      ],
+      "delta": "1/12000"
+    },
+    "witness_r": [
+      "251/1000",
+      "251/6000"
+    ],
+    "stats": {
+      "planes": 7,
+      "potential_bases": 7,
+      "nonsingular_bases": 7,
+      "distinct_affine_bases": 7,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 20,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 1,
+    "d": "1/12",
+    "eps": "1/12",
+    "alpha": "1/6",
+    "product": false,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/8",
+      false
+    ],
+    "reference": [
+      "1/8",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/12"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-253/6000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "251/2000"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "63/500",
+      "21/1000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 1,
+    "d": "1/12",
+    "eps": "1/12",
+    "alpha": "1/6",
+    "product": true,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/14",
+      true
+    ],
+    "reference": [
+      "1/14",
+      true
+    ],
+    "witness": {
+      "y": [
+        "0"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-5/336",
+            "1/14"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "5/336",
+            "-1/14"
+          ]
+        ]
+      ],
+      "delta": "1/2"
+    },
+    "witness_r": [
+      "1/14",
+      "1/84"
+    ],
+    "stats": {
+      "planes": 5,
+      "potential_bases": 5,
+      "nonsingular_bases": 5,
+      "distinct_affine_bases": 5,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 16,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 1,
+    "d": "1/12",
+    "eps": "1/12",
+    "alpha": "1/6",
+    "product": true,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/8",
+      false
+    ],
+    "reference": [
+      "1/8",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/12"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-253/6000",
+            "0"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "251/2000",
+            "0"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "63/500",
+      "21/1000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 2,
+    "d": "1/24",
+    "eps": "1/24",
+    "alpha": "1/12",
+    "product": false,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/4",
+      false
+    ],
+    "reference": [
+      "1/4",
+      false
+    ],
+    "witness": {
+      "y": [
+        "1/24000"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "333/16000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "1001/16000"
+          ]
+        ]
+      ],
+      "delta": "1/24000"
+    },
+    "witness_r": [
+      "251/1000",
+      "251/12000"
+    ],
+    "stats": {
+      "planes": 7,
+      "potential_bases": 7,
+      "nonsingular_bases": 7,
+      "distinct_affine_bases": 7,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 20,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 2,
+    "d": "1/24",
+    "eps": "1/24",
+    "alpha": "1/12",
+    "product": false,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/16",
+      false
+    ],
+    "reference": [
+      "1/16",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/24"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-8/375"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "63/1000"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "127/2000",
+      "127/24000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 2,
+    "d": "1/24",
+    "eps": "1/24",
+    "alpha": "1/12",
+    "product": true,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/26",
+      true
+    ],
+    "reference": [
+      "1/26",
+      true
+    ],
+    "witness": {
+      "y": [
+        "0"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-11/1248",
+            "1/26"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "11/1248",
+            "-1/26"
+          ]
+        ]
+      ],
+      "delta": "1/2"
+    },
+    "witness_r": [
+      "1/26",
+      "1/312"
+    ],
+    "stats": {
+      "planes": 5,
+      "potential_bases": 5,
+      "nonsingular_bases": 5,
+      "distinct_affine_bases": 5,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 16,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 2,
+    "d": "1/24",
+    "eps": "1/24",
+    "alpha": "1/12",
+    "product": true,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/16",
+      false
+    ],
+    "reference": [
+      "1/16",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/24"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-8/375",
+            "0"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "63/1000",
+            "0"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "127/2000",
+      "127/24000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 5,
+    "d": "1/60",
+    "eps": "1/60",
+    "alpha": "1/30",
+    "product": false,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/4",
+      false
+    ],
+    "reference": [
+      "1/4",
+      false
+    ],
+    "witness": {
+      "y": [
+        "1/60000"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "333/40000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "1001/40000"
+          ]
+        ]
+      ],
+      "delta": "1/60000"
+    },
+    "witness_r": [
+      "251/1000",
+      "251/30000"
+    ],
+    "stats": {
+      "planes": 7,
+      "potential_bases": 7,
+      "nonsingular_bases": 7,
+      "distinct_affine_bases": 7,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 20,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 5,
+    "d": "1/60",
+    "eps": "1/60",
+    "alpha": "1/30",
+    "product": false,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/40",
+      false
+    ],
+    "reference": [
+      "1/40",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/60"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-53/6000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "51/2000"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "13/500",
+      "13/15000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 5,
+    "d": "1/60",
+    "eps": "1/60",
+    "alpha": "1/30",
+    "product": true,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/62",
+      true
+    ],
+    "reference": [
+      "1/62",
+      true
+    ],
+    "witness": {
+      "y": [
+        "0"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-29/7440",
+            "1/62"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "29/7440",
+            "-1/62"
+          ]
+        ]
+      ],
+      "delta": "1/2"
+    },
+    "witness_r": [
+      "1/62",
+      "1/1860"
+    ],
+    "stats": {
+      "planes": 5,
+      "potential_bases": 5,
+      "nonsingular_bases": 5,
+      "distinct_affine_bases": 5,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 16,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 5,
+    "d": "1/60",
+    "eps": "1/60",
+    "alpha": "1/30",
+    "product": true,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/40",
+      false
+    ],
+    "reference": [
+      "1/40",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/60"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-53/6000",
+            "0"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "51/2000",
+            "0"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "13/500",
+      "13/15000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 10,
+    "d": "1/120",
+    "eps": "1/120",
+    "alpha": "1/60",
+    "product": false,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/4",
+      false
+    ],
+    "reference": [
+      "1/4",
+      false
+    ],
+    "witness": {
+      "y": [
+        "1/120000"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "333/80000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "1001/80000"
+          ]
+        ]
+      ],
+      "delta": "1/120000"
+    },
+    "witness_r": [
+      "251/1000",
+      "251/60000"
+    ],
+    "stats": {
+      "planes": 7,
+      "potential_bases": 7,
+      "nonsingular_bases": 7,
+      "distinct_affine_bases": 7,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 20,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 10,
+    "d": "1/120",
+    "eps": "1/120",
+    "alpha": "1/60",
+    "product": false,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/80",
+      false
+    ],
+    "reference": [
+      "1/80",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/120"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-7/1500"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "13/1000"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "27/2000",
+      "9/40000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 10,
+    "d": "1/120",
+    "eps": "1/120",
+    "alpha": "1/60",
+    "product": true,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/122",
+      true
+    ],
+    "reference": [
+      "1/122",
+      true
+    ],
+    "witness": {
+      "y": [
+        "0"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-59/29280",
+            "1/122"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "59/29280",
+            "-1/122"
+          ]
+        ]
+      ],
+      "delta": "1/2"
+    },
+    "witness_r": [
+      "1/122",
+      "1/7320"
+    ],
+    "stats": {
+      "planes": 5,
+      "potential_bases": 5,
+      "nonsingular_bases": 5,
+      "distinct_affine_bases": 5,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 16,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 10,
+    "d": "1/120",
+    "eps": "1/120",
+    "alpha": "1/60",
+    "product": true,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/80",
+      false
+    ],
+    "reference": [
+      "1/80",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/120"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-7/1500",
+            "0"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "13/1000",
+            "0"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "27/2000",
+      "9/40000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 50,
+    "d": "1/600",
+    "eps": "1/600",
+    "alpha": "1/300",
+    "product": false,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/4",
+      false
+    ],
+    "reference": [
+      "1/4",
+      false
+    ],
+    "witness": {
+      "y": [
+        "1/600000"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "333/400000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "1001/400000"
+          ]
+        ]
+      ],
+      "delta": "1/600000"
+    },
+    "witness_r": [
+      "251/1000",
+      "251/300000"
+    ],
+    "stats": {
+      "planes": 7,
+      "potential_bases": 7,
+      "nonsingular_bases": 7,
+      "distinct_affine_bases": 7,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 20,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 50,
+    "d": "1/600",
+    "eps": "1/600",
+    "alpha": "1/300",
+    "product": false,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/400",
+      false
+    ],
+    "reference": [
+      "1/400",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/600"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-1/750"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "3/1000"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "7/2000",
+      "7/600000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 50,
+    "d": "1/600",
+    "eps": "1/600",
+    "alpha": "1/300",
+    "product": true,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/602",
+      true
+    ],
+    "reference": [
+      "1/602",
+      true
+    ],
+    "witness": {
+      "y": [
+        "0"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-299/722400",
+            "1/602"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "299/722400",
+            "-1/602"
+          ]
+        ]
+      ],
+      "delta": "1/2"
+    },
+    "witness_r": [
+      "1/602",
+      "1/180600"
+    ],
+    "stats": {
+      "planes": 5,
+      "potential_bases": 5,
+      "nonsingular_bases": 5,
+      "distinct_affine_bases": 5,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 16,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 50,
+    "d": "1/600",
+    "eps": "1/600",
+    "alpha": "1/300",
+    "product": true,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/400",
+      false
+    ],
+    "reference": [
+      "1/400",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/600"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-1/750",
+            "0"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "3/1000",
+            "0"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "7/2000",
+      "7/600000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 100,
+    "d": "1/1200",
+    "eps": "1/1200",
+    "alpha": "1/600",
+    "product": false,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/4",
+      false
+    ],
+    "reference": [
+      "1/4",
+      false
+    ],
+    "witness": {
+      "y": [
+        "1/1200000"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "333/800000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "1001/800000"
+          ]
+        ]
+      ],
+      "delta": "1/1200000"
+    },
+    "witness_r": [
+      "251/1000",
+      "251/600000"
+    ],
+    "stats": {
+      "planes": 7,
+      "potential_bases": 7,
+      "nonsingular_bases": 7,
+      "distinct_affine_bases": 7,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 20,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 100,
+    "d": "1/1200",
+    "eps": "1/1200",
+    "alpha": "1/600",
+    "product": false,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/800",
+      false
+    ],
+    "reference": [
+      "1/800",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/1200"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-11/12000"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "7/4000"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "9/4000",
+      "3/800000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 100,
+    "d": "1/1200",
+    "eps": "1/1200",
+    "alpha": "1/600",
+    "product": true,
+    "probe": [
+      0
+    ],
+    "radius": [
+      "1/1202",
+      true
+    ],
+    "reference": [
+      "1/1202",
+      true
+    ],
+    "witness": {
+      "y": [
+        "0"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-599/2884800",
+            "1/1202"
+          ]
+        ],
+        [
+          1,
+          0,
+          [
+            "599/2884800",
+            "-1/1202"
+          ]
+        ]
+      ],
+      "delta": "1/2"
+    },
+    "witness_r": [
+      "1/1202",
+      "1/721200"
+    ],
+    "stats": {
+      "planes": 5,
+      "potential_bases": 5,
+      "nonsingular_bases": 5,
+      "distinct_affine_bases": 5,
+      "nonconstant_terms": 5,
+      "terms": 3,
+      "projected_rows": 16,
+      "projected_branches": 4
+    }
+  },
+  {
+    "L": 100,
+    "d": "1/1200",
+    "eps": "1/1200",
+    "alpha": "1/600",
+    "product": true,
+    "probe": [
+      1
+    ],
+    "radius": [
+      "1/800",
+      false
+    ],
+    "reference": [
+      "1/800",
+      false
+    ],
+    "witness": {
+      "y": [
+        "-1/1200"
+      ],
+      "states": [
+        [
+          0,
+          1,
+          [
+            "-11/12000",
+            "0"
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            "7/4000",
+            "0"
+          ]
+        ]
+      ],
+      "delta": "1/2000"
+    },
+    "witness_r": [
+      "9/4000",
+      "3/800000"
+    ],
+    "stats": {
+      "planes": 3,
+      "potential_bases": 3,
+      "nonsingular_bases": 3,
+      "distinct_affine_bases": 3,
+      "nonconstant_terms": 2,
+      "terms": 1,
+      "projected_rows": 12,
+      "projected_branches": 4
+    }
+  }
+]

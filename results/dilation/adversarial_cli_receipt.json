@@ -1,0 +1,36 @@
+{
+  "genuine": [
+    "radius",
+    "atlas",
+    "decide",
+    "design",
+    "unresolved_not_certificate"
+  ],
+  "rejected": [
+    "wrong_radius",
+    "wrong_boundary",
+    "integer_boundary",
+    "invalid_origin_index",
+    "invalid_origin_latent",
+    "off_ray_witness",
+    "negative_delta",
+    "negative_world_index",
+    "boolean_world_index",
+    "wrong_input_hash",
+    "wrong_probe",
+    "empty_formula",
+    "integer_strict_flag",
+    "empty_design_trace",
+    "invalid_master_cost",
+    "empty_atlas",
+    "flipped_decision",
+    "duplicate_json_key",
+    "nonfinite_json",
+    "-O radius.json",
+    "-O wrong_radius.json",
+    "-OO radius.json",
+    "-OO wrong_radius.json",
+    "PYTHONOPTIMIZE=1"
+  ],
+  "scope": "CLI proof fields, malformed JSON, optimisation-mode guard; not a security guarantee for arbitrary code execution or denial-of-service"
+}

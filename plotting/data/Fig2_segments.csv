@@ -1,0 +1,4 @@
+segment,x1,y1,x2,y2,line_style
+boundary_vertical,1,0,1,1,--
+boundary_horizontal,0,1,1,1,--
+witness_segment,0,3/2,3/2,0,-

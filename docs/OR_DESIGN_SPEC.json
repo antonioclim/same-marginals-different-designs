@@ -1,0 +1,20 @@
+{
+  "purpose": "Stylised three-zone temporary service allocation; scores are modelled net service-benefit units, not observations or calibrated industrial data.",
+  "nominal_regimes": [-1,1],
+  "utility": "h_i(s)+b_i*u; only one service unit is deployed and capacity is assumed sufficient. The decision aims at the best net benefit within epsilon.",
+  "u": "common demand-shift coordinate bounded by min(r1,cap); observation-error bands use r2; product version introduces a separate independently admissible observation copy u_prime conditional on s",
+  "probe_offsets_and_slopes": "A local load deviation s+u; B administrative regime readout s; C a third-zone load proxy with slope b_C; D high-precision differential load survey s+u. Noise bands A: r2, B:0, C:2*r2, D:r2/4.",
+  "costs": [2,1,1,4],
+  "budget_for_radius": 2,
+  "fixed_radius": ["3/2","1/4"],
+  "ray": ["1","1/4"],
+  "variants": [
+    {"id":"transfer", "base":[5,5,"23/5"],"nominal_coeff":[1,-1,0],"latent_coeff":[1,-1,"1/4"],"cap":3,"epsilon":"2/5"},
+    {"id":"third_zone_competitive", "base":[5,5,"51/10"],"nominal_coeff":[1,-1,0],"latent_coeff":[1,-1,"-1/2"],"cap":3,"epsilon":"1/2"},
+    {"id":"unequal_benefit", "base":["26/5","49/10","47/10"],"nominal_coeff":[1,-1,"1/3"],"latent_coeff":["3/4","-5/4","1/2"],"cap":2,"epsilon":"1/3"},
+    {"id":"uniformly_acceptable", "base":[5,5,10],"nominal_coeff":[1,-1,0],"latent_coeff":[1,-1,0],"cap":2,"epsilon":"1/2"},
+    {"id":"bounded_shift", "base":[5,5,"24/5"],"nominal_coeff":[1,-1,0],"latent_coeff":[1,-1,"1/4"],"cap":"2/5","epsilon":"2/5"},
+    {"id":"three_direction", "base":["51/10","49/10","26/5"],"nominal_coeff":[1,-1,"-1/2"],"latent_coeff":["3/2","-1/2","-1"],"cap":3,"epsilon":"3/5"}
+  ],
+  "evaluation": "all 16 subsets at fixed point, exact point oracle + independent original FM; radii for cost <=2 subsets with exact DNF and strict FM. Cost-minimum cuts compare DP and numerical HiGHS proposal on same cuts. Count catalogue infeasibility and infinite/zero radii separately. Ties resolved by min(cost,subset) lexicographic after radius; open vs closed boundary used as secondary safety ordering. No inference to measured systems."
+}

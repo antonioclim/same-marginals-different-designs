@@ -1,0 +1,276 @@
+{
+  "records": [
+    {
+      "file": "models.json",
+      "index": 0,
+      "terms": 8,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 1,
+      "terms": 21,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 2,
+      "terms": 27,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 3,
+      "terms": 323,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 4,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 5,
+      "terms": 3,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 6,
+      "terms": 212,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 7,
+      "terms": 58,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 8,
+      "terms": 10,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 9,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 10,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 11,
+      "terms": 32,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 12,
+      "terms": 196,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 13,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 14,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 15,
+      "terms": 75,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 16,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 17,
+      "terms": 17,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 18,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 19,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 20,
+      "terms": 18,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 21,
+      "terms": 377,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 22,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 23,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 24,
+      "terms": 76,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 25,
+      "terms": 5,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 26,
+      "terms": 5,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 27,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 28,
+      "terms": 9,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 29,
+      "terms": 40,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 30,
+      "terms": 60,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 31,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 32,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 33,
+      "terms": 98,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 34,
+      "terms": 2,
+      "verified": true
+    },
+    {
+      "file": "models.json",
+      "index": 35,
+      "terms": 4,
+      "verified": true
+    },
+    {
+      "file": "atlas.json",
+      "index": 0,
+      "terms": 3,
+      "verified": true
+    },
+    {
+      "file": "atlas.json",
+      "index": 1,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "atlas.json",
+      "index": 2,
+      "terms": 3,
+      "verified": true
+    },
+    {
+      "file": "atlas.json",
+      "index": 3,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "edges.json",
+      "index": 0,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "edges.json",
+      "index": 1,
+      "terms": 2,
+      "verified": true
+    },
+    {
+      "file": "edges.json",
+      "index": 2,
+      "terms": 0,
+      "verified": true
+    },
+    {
+      "file": "edges.json",
+      "index": 3,
+      "terms": 1,
+      "verified": true
+    },
+    {
+      "file": "edges.json",
+      "index": 4,
+      "terms": 1,
+      "verified": true
+    }
+  ],
+  "atlas_slices": 22,
+  "tampered_formula_rejected": true
+}

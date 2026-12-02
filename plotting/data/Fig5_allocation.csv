@@ -1,0 +1,7 @@
+scenario,label,budget,joint_optimal_radius,product_optimal_evaluated_jointly_radius,joint_cost,product_cost,plotted,reason
+transfer,Transfer,4,16/5,6/5,4,1,true,finite pair
+third_zone_competitive,Third zone,4,5/4,14/15,3,1,true,finite pair
+unequal_benefit,Unequal benefit,4,8/3,61/60,4,1,true,finite pair
+uniformly_acceptable,Uniformly acceptable,4,inf,inf,0,0,false,both radii infinite; retained but not plotted
+bounded_shift,Bounded shift,4,inf,inf,1,1,false,both radii infinite; retained but not plotted
+three_direction,Three direction,4,24/25,4/5,3,1,true,finite pair

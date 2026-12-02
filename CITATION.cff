@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use these research artefacts, please cite this exact version.
+title: 'Same Marginals, Different Designs: Exact Robustness Radii under Coupled Discrepancy
+  — reproducibility software and evidence'
+type: software
+version: 1.0.0
+authors:
+- family-names: Toma
+  given-names: Andrei
+  affiliation: Bucharest University of Economic Studies
+- family-names: Clim
+  given-names: Antonio
+  affiliation: Bucharest University of Economic Studies
+  orcid: https://orcid.org/0000-0003-4745-0431
+license:
+- MIT
+- CC-BY-4.0
+keywords:
+- robust optimisation
+- observation design
+- coupled discrepancy
+- minimax regret
+- quantifier elimination
+- computational geometry
